@@ -121,6 +121,7 @@ open class MainActivity : AppCompatActivity() {
         keyBadge = badge()
         keyStatus = ui.label("", 13f, ui.secondary)
         keyInput = field(getString(R.string.key_hint)).apply {
+            id = R.id.key_input
             inputType = InputType.TYPE_CLASS_TEXT or InputType.TYPE_TEXT_VARIATION_PASSWORD
         }
         testResult = ui.label("", 13f, ui.secondary).apply { visibility = View.GONE }
